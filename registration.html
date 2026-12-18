@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Register for a course at FutureTech Academy.">
+    <title>Course Registration | FutureTech Academy</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a class="logo" href="index.html#home">FutureTech<span> Academy</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">About Us</a></li>
+                <li><a href="index.html#courses">Courses</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+            <a class="btn btn-small" href="index.html">Back to Website</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="registration-hero">
+            <div class="container">
+                <p class="eyebrow">START LEARNING</p>
+                <h1>Student Registration</h1>
+                <p>Complete the form below to express your interest in a course.</p>
+            </div>
+        </section>
+
+        <section class="registration-section">
+            <form class="registration-container" action="#" method="post">
+                <div class="form-intro">
+                    <h2>Registration Form</h2>
+                    <p>Fields marked with * are required.</p>
+                </div>
+
+                <div class="form-group">
+                    <label for="full-name">Full Name *</label>
+                    <input type="text" id="full-name" name="full-name" placeholder="Enter your full name" autocomplete="name" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" placeholder="example@email.com" autocomplete="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="mobile">Mobile Number *</label>
+                        <input type="tel" id="mobile" name="mobile" placeholder="Enter mobile number" autocomplete="tel" pattern="[0-9]{10}" title="Enter a 10-digit mobile number" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="password">Password *</label>
+                        <input type="password" id="password" name="password" placeholder="Create a password" minlength="8" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="dob">Date of Birth *</label>
+                        <input type="date" id="dob" name="dob" required>
+                    </div>
+                </div>
+
+                <fieldset class="form-group fieldset">
+                    <legend>Gender</legend>
+                    <div class="radio-group">
+                        <label><input type="radio" name="gender" value="female"> Female</label>
+                        <label><input type="radio" name="gender" value="male"> Male</label>
+                        <label><input type="radio" name="gender" value="other"> Other</label>
+                        <label><input type="radio" name="gender" value="prefer-not-to-say"> Prefer not to say</label>
+                    </div>
+                </fieldset>
+
+                <div class="form-group">
+                    <label for="course">Select Course *</label>
+                    <select id="course" name="course" required>
+                        <option value="">-- Choose a course --</option>
+                        <option>Full Stack Development</option>
+                        <option>Data Science</option>
+                        <option>Python Programming</option>
+                        <option>Java Development</option>
+                        <option>UI/UX Design</option>
+                        <option>Artificial Intelligence</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Address *</label>
+                    <textarea id="address" name="address" rows="4" placeholder="Enter your address" autocomplete="street-address" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="resume">Upload Resume (PDF, optional)</label>
+                    <input type="file" id="resume" name="resume" accept=".pdf,application/pdf">
+                </div>
+
+                <div class="terms-group">
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">I confirm that the information provided is correct. *</label>
+                </div>
+
+                <div class="form-buttons">
+                    <button class="btn" type="submit">Submit Registration</button>
+                    <button class="btn btn-light" type="reset">Reset Form</button>
+                </div>
+
+                <p class="form-disclaimer">
+                    Demonstration form only: this static HTML/CSS project does not store or send registration data.
+                    A backend service is required for real submissions.
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container registration-footer">
+            <a class="footer-logo" href="index.html">FutureTech Academy</a>
+            <p>&copy; 2026 FutureTech Academy. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
